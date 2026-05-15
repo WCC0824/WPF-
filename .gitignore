@@ -1,0 +1,22 @@
+# Compiled output
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+
+# Logs
+*.log
+*.txt
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+
+# NuGet
+packages/
+*.nupkg
+
+# Build artifacts
+publish/
